@@ -4,4 +4,7 @@ data/
 *.bam
 *.sam
 *.vcf.gz
+*.sra
 
+# Temporary fasterq-dump files
+bin/fasterq.tmp*/
