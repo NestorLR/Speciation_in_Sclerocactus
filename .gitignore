@@ -1,0 +1,7 @@
+data/
+*.fastq
+*.fq
+*.bam
+*.sam
+*.vcf.gz
+
